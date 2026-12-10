@@ -12,6 +12,8 @@ ENTRY = (
     "profundity is just the next word trying not to embarrass the last."
 )
 
+# Reviser note: it lands because the joke admits the mechanism plainly,
+# so the reader laughs at the machinery instead of being fooled by it.
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
